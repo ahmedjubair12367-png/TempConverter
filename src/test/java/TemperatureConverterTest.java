@@ -29,7 +29,7 @@ class TemperatureConverterTest {
 
     @Test
     void convertsBoilingPointToCelsius() {
-        assertEquals(100.0, TemperatureConverter.convertFahrenheitToCelsius(200.0), DELTA);
+        assertEquals(100.0, TemperatureConverter.convertFahrenheitToCelsius(212.0), DELTA);
     }
 
     // --- Celsius to Kelvin Tests ---
